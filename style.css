@@ -1,0 +1,223 @@
+body{
+  background-color: #bdf3ca;
+  -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+*{
+    margin: 0px 0px;
+    padding:0px 0px;
+}
+.mar1{
+  position: relative;
+    color: green;
+    background-color:rgb(129, 243, 153);
+    padding:5px 0px;
+    border-radius:2px;
+}
+.mar1:hover{
+    color:red;
+    cursor: arrow;
+}
+.nav-bar{
+    position: relative;
+    background-color:transparent;
+    float:left;
+    width:90%;
+    margin-left:13px;
+}
+.nav-bar li{
+    float:left;
+    list-style: none;
+    margin:3.99px;
+	  margin-left:3px;
+    font-size:20px;
+    font-family:'san-serif';
+    border-radius:10px;
+}
+.nav-bar li a{
+    padding: 5px 10px;
+    text-decoration: none;
+    color:rgb(2, 122, 2);
+    border:1px solid rgb(3, 158, 3);
+    border-radius:10px;
+}
+.nav-bar li a:hover{
+   color:rgb(255, 255, 255);
+   background:rgb(108, 214, 98);
+   border-radius:10px;
+   padding: 5px 10px;
+   border:2px solid rgb(255, 255, 255);
+}
+.nav-bar ul{
+    overflow: auto;
+}
+.search{
+    float:right;
+    margin-right:0px;
+    width: 330px;
+    border: 03px solid #009933;
+    padding: 5px;
+    border-radius:30px;
+    display:flex;
+    margin-top:0px;
+    justify-content:center;
+}
+.search input{
+	background:transparent;
+	border:none;
+	outline:0px;
+	width:330px;
+    font-family:sans-serif;
+    color:rgb(29, 33, 87);
+    font-size: 15px;
+}
+.search:hover input::placeholder{
+  display:none;
+}
+.search:hover{
+    color:blue;
+    cursor: pointer;
+    background:rgb(218, 240, 215);
+}
+.icon-search{
+    color:#009933;
+    font-size:30 px;
+}
+.icon-search:hover{
+  color:blue;
+  cursor: pointer;
+}
+.footer {
+    position: absolute;
+    margin-top:190px;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 100%;
+    width: 100%;
+    background: #10182F;
+    font-family: "cambria";
+  }
+  .footer .footer-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 3.5rem;
+    padding: 50px;
+  }
+  .footer-row .footer-col h4 {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 400;
+  }
+  .footer-col .links {
+    margin-top: 20px;
+  }
+  .footer-col .links li {
+    list-style: none;
+    margin-bottom: 14px;
+  }
+  .footer-col .links li a {
+    text-decoration: none;
+    color: #ffffff;
+  }
+  .footer-col .links li a:hover {
+    color: #fff;
+  }
+  .footer-col p {
+    margin: 20px 0;
+    color: #ffffff;
+    max-width: 300px;
+  }
+  .footer-col form {
+    display: flex;
+    gap: 5px;
+  }
+  .footer-col input {
+    height: 40px;
+    border-radius: 10px;
+    background: none;
+    width: 100%;
+    outline: none;
+    border: 1px solid #7489C6 ;
+    caret-color: #fff;
+    color: #fff;
+    padding-left: 10px;
+  }
+  .footer-col input::placeholder {
+    color: #ccc;
+  }
+   .footer-col form button {
+    background: #fff;
+    outline: none;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.2s ease;
+  }
+  .footer-col form button:hover {
+    background: #70ee90;
+  }
+  .footer-col .fooicons {
+    display: flex;
+    margin-top: 30px;
+    gap: 30px;
+    cursor: pointer;
+  }
+  .footer-col .fooicons i {
+    color: #ffffff;
+  }
+  .footer-col .fooicons i:hover  {
+    color: #0fe4f3;
+    border-color:aqua;
+  }
+.fooicons i{
+    border:3px solid #70ee90;
+    border-radius:50px;
+    padding: 5px 10px;
+}
+.user{
+  margin-top:0px;
+  float:right;
+  margin-right:20px;
+  cursor: pointer;
+}
+.osd{
+  font-size:40px;
+}
+.userlog {
+  color:green;
+}
+.userlog:hover{
+  color:rgb(4, 3, 29);
+}
+.osd{
+  color:green;
+}
+.osd:hover{
+  color:rgb(4, 3, 29);
+}
+.blink {
+  animation: blinker 1.5s linear infinite;
+  font-family: sans-serif;
+  }
+  @keyframes blinker {
+  2% {
+  opacity: 0;
+   }
+  }
+  .blinkr {
+    animation: blinker 1.0s linear infinite;
+    color: red;
+    font-family: sans-serif;
+}
+@keyframes blinker {
+    50% {
+        opacity: 0;
+    }
+}
