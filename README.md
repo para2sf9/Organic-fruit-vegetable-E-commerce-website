@@ -1,4 +1,5 @@
 # Organic-fruit-vegetable-E-commerce-website
+<br/>Organic-fruit-vegetable-E-commerce-website describe the process of purchasing organic fruits and vegetables online, emphasizing the benefits of organic farming and the importance of traceability and transparency. These websites offer a variety of organic products, including fresh vegetables, fruits, grains, pulses, and spices, all delivered directly from verified organic farmers to your home. They provide a range of services, such as weekly harvest drops, seasonal recipes, and exclusive farmer stories, ensuring a fresh and nutritious supply of organic produce.<br/>
 Organic Farming, Organic Fruits, Organic Vegetables
 <img width="1366" height="634" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/59b8b344-18e2-4427-8919-e5d86b69f25a" />
 <img width="1366" height="638" alt="Screenshot (41)" src="https://github.com/user-attachments/assets/5b631072-6427-48c3-b029-32b8f410f3b2" />
