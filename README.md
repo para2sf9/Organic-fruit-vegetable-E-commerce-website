@@ -10,6 +10,7 @@ Organic Farming, Organic Fruits, Organic Vegetables
 <img width="1366" height="768" alt="Screenshot (47)" src="https://github.com/user-attachments/assets/e081b004-d669-4e20-bfce-4ff696b35206" />
 <img width="1366" height="768" alt="Screenshot (48)" src="https://github.com/user-attachments/assets/b9125dc1-ed6e-4335-8750-905f4419f9f9" />
 <img width="1366" height="768" alt="Screenshot (49)" src="https://github.com/user-attachments/assets/bfd40963-eace-4fee-8aa1-c9c017ac22be" />
+<img width="564" height="329" alt="image" src="https://github.com/user-attachments/assets/2ff2f370-642a-4bff-95f5-fa235ed5f66a" />
 <img width="1366" height="768" alt="Screenshot (50)" src="https://github.com/user-attachments/assets/faf65029-4fa7-4ff2-9350-3b1c2c0da484" />
 <img width="1366" height="768" alt="Screenshot (51)" src="https://github.com/user-attachments/assets/7213e33b-93d8-4849-9a41-c824a6ec1011" />
 <img width="1366" height="768" alt="Screenshot (52)" src="https://github.com/user-attachments/assets/6e1eb4a2-0884-4743-a1bf-e38daf497579" />
